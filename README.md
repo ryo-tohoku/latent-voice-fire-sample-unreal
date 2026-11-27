@@ -1,13 +1,13 @@
 # Latent Voice: Fire sample for Unreal Engine
 
-An Unreal Engine 5.8 project for the Mac and Windows (Windows is a preview): say ファイア and a campfire lights, say it again and it flares up, say ストップ and it goes out.
+An Unreal Engine 5.8 project for the Mac and Windows (Windows is a preview): say ファイア and a campfire lights and flares up, higher when you say it loudly; say ストップ and it goes out.
 
 This repository has the sample only. The plugin comes from the developer portal. Add it before you open the project.
 
 ## What you need
 
 - A Mac with Apple silicon, or a Windows PC (x64; a preview). Intel Macs are not supported.
-- Unreal Engine 5.8 and the Latent Voice Unreal plugin 0.1.2 or later.
+- Unreal Engine 5.8 and the Latent Voice Unreal plugin 0.2.0 or later.
 - On a Mac, Xcode; on Windows, Visual Studio with the C++ tools. Each in a version that Unreal Engine 5.8 supports.
 - This is a C++ project: the plugin comes as source and is built with it.
 - A folder path with ASCII letters only. Spaces are fine.
@@ -27,6 +27,8 @@ To package a game of your own, see the plugin's `Install.md`.
 
 The level is `Content/Fire/FireMap`. The Blueprints are in `Content/Fire/Blueprints`.
 
+The words are set in two places: in **Tools > Latent Voice > Words（単語とレベル）** for the level, and on **Voice Control** in **Details > Voice > Words**. The order there gives each word's number for the campfire: ファイア is 0, ストップ is 1.
+
 ## License
 
 This sample is under the [MIT License](LICENSE). The plugin isn't part of this repository and has its own license.
@@ -40,14 +42,14 @@ Unreal Engine is a trademark of Epic Games, Inc. This sample is not made or endo
 
 # Latent Voice: Fire サンプル（Unreal Engine）
 
-「ファイア」と言うと焚き火がつき、もう一度言うと炎が大きく揺れ、「ストップ」と言うと消える、Mac と Windows 用の Unreal Engine 5.8 プロジェクトです（Windows はプレビュー）。
+「ファイア」と言うと焚き火がついて炎が燃え上がり（大きな声なら高く）、「ストップ」と言うと消える、Mac と Windows 用の Unreal Engine 5.8 プロジェクトです（Windows はプレビュー）。
 
 このリポジトリにはサンプルだけが入っています。プラグインは開発者ポータルから入手します。プロジェクトを開く前に追加してください。
 
 ## 必要なもの
 
 - Apple シリコンの Mac、または Windows の PC（x64、プレビュー）。Intel Mac には対応していません。
-- Unreal Engine 5.8 と Latent Voice Unreal プラグイン 0.1.2 以降。
+- Unreal Engine 5.8 と Latent Voice Unreal プラグイン 0.2.0 以降。
 - Mac では Xcode、Windows では Visual Studio（C++ のツール）。どちらも Unreal Engine 5.8 が対応するバージョン。
 - C++ プロジェクトであること。プラグインはソースで提供され、プロジェクトと一緒にビルドされます。
 - 英数字だけのフォルダーパス。スペースは使えます。
@@ -66,6 +68,8 @@ Unreal Engine is a trademark of Epic Games, Inc. This sample is not made or endo
 ## サンプルの場所
 
 レベルは `Content/Fire/FireMap`、Blueprint は `Content/Fire/Blueprints` にあります。
+
+単語は 2 か所で設定します。レベルで聞き取る単語を **Tools > Latent Voice > Words（単語とレベル）** で、焚き火に渡す単語を **Voice Control** の **Details > Voice > Words** で設定します。Words の順番が単語の番号になります（ファイアが 0、ストップが 1）。
 
 ## ライセンス
 
