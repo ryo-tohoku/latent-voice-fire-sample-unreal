@@ -7,7 +7,7 @@ This repository has the sample only. The plugin comes from the developer portal.
 ## What you need
 
 - A Mac with Apple silicon, or a Windows PC (x64; a preview). Intel Macs are not supported.
-- Unreal Engine 5.8 and the Latent Voice Unreal plugin 0.2.0 or later.
+- Unreal Engine 5.8 and the Latent Voice Unreal plugin 0.3.0 or later.
 - On a Mac, Xcode; on Windows, Visual Studio with the C++ tools. Each in a version that Unreal Engine 5.8 supports.
 - This is a C++ project: the plugin comes as source and is built with it.
 - A folder path with ASCII letters only. Spaces are fine.
@@ -49,7 +49,7 @@ Unreal Engine is a trademark of Epic Games, Inc. This sample is not made or endo
 ## 必要なもの
 
 - Apple シリコンの Mac、または Windows の PC（x64、プレビュー）。Intel Mac には対応していません。
-- Unreal Engine 5.8 と Latent Voice Unreal プラグイン 0.2.0 以降。
+- Unreal Engine 5.8 と Latent Voice Unreal プラグイン 0.3.0 以降。
 - Mac では Xcode、Windows では Visual Studio（C++ のツール）。どちらも Unreal Engine 5.8 が対応するバージョン。
 - C++ プロジェクトであること。プラグインはソースで提供され、プロジェクトと一緒にビルドされます。
 - 英数字だけのフォルダーパス。スペースは使えます。
